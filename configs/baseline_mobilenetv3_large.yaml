@@ -1,0 +1,26 @@
+# Reproducible baseline configuration (MobileNetV3-Large, 10 tea cultivars).
+dataset:
+  root: null
+  input_size: 448
+  classes: 10
+  splits:
+    train: train
+    val: val
+    test: test
+
+training:
+  backbone: mobilenet_v3_large
+  batch_size: 16
+  workers: 2
+  epochs: 25
+  learning_rate: 0.0003
+  weight_decay: 0.00001
+  augmentation: normal
+  mixup: true
+  mixup_alpha: 0.2
+  seed: 42
+  device: cuda
+
+output:
+  directory: results/generated/baseline_mobilenetv3
+  log_directory: results/generated/baseline_mobilenetv3/logs

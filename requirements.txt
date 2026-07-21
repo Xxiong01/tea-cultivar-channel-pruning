@@ -1,0 +1,13 @@
+# Python 3.9; install PyTorch 1.13.1 / CUDA 11.7 first (or use environment.yml).
+numpy==1.26.4
+pillow==11.3.0
+opencv-python==4.9.0.80
+torch-pruning==1.2.5
+thop==0.1.1.post2209072238
+pandas==1.5.3
+PyYAML==6.0.2
+matplotlib==3.7.1
+seaborn==0.13.2
+scikit-learn==1.2.2
+tqdm==4.67.1
+openpyxl==3.1.5

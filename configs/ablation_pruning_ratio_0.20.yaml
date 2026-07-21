@@ -1,0 +1,27 @@
+# Channel-importance ablation configuration used for the 0.2 pruning-ratio study.
+dataset:
+  root: null
+  input_size: 448
+  classes: 10
+
+model:
+  baseline_checkpoint: checkpoints/baseline_mobilenetv3_large.pth
+  importance_scores_dir: artifacts/importance_scores
+
+experiment:
+  variants:
+    - l1
+    - l1_bio
+    - l1_bio_se
+  pruning_ratio: 0.2
+  seed: 42
+  device: cuda
+  output_dir: results/generated/pruning_ratio_0.20
+
+finetuning:
+  epochs: 25
+  batch_size: 16
+  workers: 0
+  learning_rate: 0.0001
+  validate_every_epoch: true
+  timing_batches: 30
